@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id main
+id rvHome
+id tvDescription
+id tvHeading
+id tvUser
+layout activity_main
+layout items_home
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Base.Theme.ApiHitProject
+style Theme.ApiHitProject
+xml backup_rules
+xml data_extraction_rules
